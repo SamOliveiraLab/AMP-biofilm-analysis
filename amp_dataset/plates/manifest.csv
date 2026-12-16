@@ -1,0 +1,31 @@
+assay_id,species,sample_id,plate_id,view_id,condition,medium_condition,image_scale,photo_path,mask_path
+AMP-plate-regrowth,E. coli,EC-PBS,EC-PBS,reverse,PBS,Media (LB),normalized-300px,photos/EC-PBS-reverse.png,masks/EC-PBS-reverse.tif
+AMP-plate-regrowth,E. coli,EC-Media-LB,EC-Media-LB,reverse,Media (LB),Media (LB),normalized-300px,photos/EC-Media-LB-reverse.png,masks/EC-Media-LB-reverse.tif
+AMP-plate-regrowth,E. coli,EC-Tween-20,EC-Tween-20,front,Tween 20,Media (LB),normalized-300px,photos/EC-Tween-20-front.png,masks/EC-Tween-20-front.tif
+AMP-plate-regrowth,E. coli,EC-Tween-20,EC-Tween-20,reverse,Tween 20,Media (LB),normalized-300px,photos/EC-Tween-20-reverse.png,masks/EC-Tween-20-reverse.tif
+AMP-plate-regrowth,E. coli,EC-Antibiotic,EC-Antibiotic,reverse,Antibiotic,Media (LB),normalized-300px,photos/EC-Antibiotic-reverse.png,masks/EC-Antibiotic-reverse.tif
+AMP-plate-regrowth,E. coli,EC-BotrAMP14,EC-BotrAMP14,reverse,BotrAMP14,Media (LB),normalized-300px,photos/EC-BotrAMP14-reverse.png,masks/EC-BotrAMP14-reverse.tif
+AMP-plate-regrowth,E. coli,EC-CrotAMP14,EC-CrotAMP14,reverse,CrotAMP14,Media (LB),normalized-300px,photos/EC-CrotAMP14-reverse.png,masks/EC-CrotAMP14-reverse.tif
+AMP-plate-regrowth,E. coli,EC-EcDBS1R5,EC-EcDBS1R5,reverse,EcDBS1R5,Media (LB),normalized-300px,photos/EC-EcDBS1R5-reverse.png,masks/EC-EcDBS1R5-reverse.tif
+AMP-plate-regrowth,E. coli,EC-L-L,EC-L-L,front,L-L,Media (LB),normalized-300px,photos/EC-L-L-front.png,masks/EC-L-L-front.tif
+AMP-plate-regrowth,E. coli,EC-L-L,EC-L-L,reverse,L-L,Media (LB),normalized-300px,photos/EC-L-L-reverse.png,masks/EC-L-L-reverse.tif
+AMP-plate-regrowth,E. coli,EC-H-H,EC-H-H,front,H-H,Media (LB),normalized-300px,photos/EC-H-H-front.png,masks/EC-H-H-front.tif
+AMP-plate-regrowth,E. coli,EC-H-H,EC-H-H,reverse,H-H,Media (LB),normalized-300px,photos/EC-H-H-reverse.png,masks/EC-H-H-reverse.tif
+AMP-plate-regrowth,E. coli,EC-D-D,EC-D-D,front,D-D,Media (LB),normalized-300px,photos/EC-D-D-front.png,masks/EC-D-D-front.tif
+AMP-plate-regrowth,E. coli,EC-D-D,EC-D-D,reverse,D-D,Media (LB),normalized-300px,photos/EC-D-D-reverse.png,masks/EC-D-D-reverse.tif
+AMP-plate-regrowth,E. coli,EC-HA-LP,EC-HA-LP,front,HA-LP,Media (LB),normalized-300px,photos/EC-HA-LP-front.png,masks/EC-HA-LP-front.tif
+AMP-plate-regrowth,E. coli,EC-HA-LP,EC-HA-LP,reverse,HA-LP,Media (LB),normalized-300px,photos/EC-HA-LP-reverse.png,masks/EC-HA-LP-reverse.tif
+AMP-plate-regrowth,E. coli,EC-LA-HP,EC-LA-HP,front,LA-HP,Media (LB),normalized-300px,photos/EC-LA-HP-front.png,masks/EC-LA-HP-front.tif
+AMP-plate-regrowth,E. coli,EC-LA-HP,EC-LA-HP,reverse,LA-HP,Media (LB),normalized-300px,photos/EC-LA-HP-reverse.png,masks/EC-LA-HP-reverse.tif
+AMP-plate-regrowth,S. aureus,SA-PBS,SA-PBS,reverse,PBS,Media (N3),normalized-300px,photos/SA-PBS-reverse.png,masks/SA-PBS-reverse.tif
+AMP-plate-regrowth,S. aureus,SA-Media-N3,SA-Media-N3,reverse,Media (N3),Media (N3),normalized-300px,photos/SA-Media-N3-reverse.png,masks/SA-Media-N3-reverse.tif
+AMP-plate-regrowth,S. aureus,SA-Tween-20,SA-Tween-20,front,Tween 20,Media (N3),normalized-300px,photos/SA-Tween-20-front.png,masks/SA-Tween-20-front.tif
+AMP-plate-regrowth,S. aureus,SA-Antibiotic,SA-Antibiotic,reverse,Antibiotic,Media (N3),normalized-300px,photos/SA-Antibiotic-reverse.png,masks/SA-Antibiotic-reverse.tif
+AMP-plate-regrowth,S. aureus,SA-BotrAMP14,SA-BotrAMP14,reverse,BotrAMP14,Media (N3),normalized-300px,photos/SA-BotrAMP14-reverse.png,masks/SA-BotrAMP14-reverse.tif
+AMP-plate-regrowth,S. aureus,SA-CrotAMP14,SA-CrotAMP14,reverse,CrotAMP14,Media (N3),normalized-300px,photos/SA-CrotAMP14-reverse.png,masks/SA-CrotAMP14-reverse.tif
+AMP-plate-regrowth,S. aureus,SA-EcDBS1R5,SA-EcDBS1R5,reverse,EcDBS1R5,Media (N3),normalized-300px,photos/SA-EcDBS1R5-reverse.png,masks/SA-EcDBS1R5-reverse.tif
+AMP-plate-regrowth,S. aureus,SA-L-L,SA-L-L,front,L-L,Media (N3),normalized-300px,photos/SA-L-L-front.png,masks/SA-L-L-front.tif
+AMP-plate-regrowth,S. aureus,SA-H-H,SA-H-H,front,H-H,Media (N3),normalized-300px,photos/SA-H-H-front.png,masks/SA-H-H-front.tif
+AMP-plate-regrowth,S. aureus,SA-D-D,SA-D-D,front,D-D,Media (N3),normalized-300px,photos/SA-D-D-front.png,masks/SA-D-D-front.tif
+AMP-plate-regrowth,S. aureus,SA-HA-LP,SA-HA-LP,front,HA-LP,Media (N3),normalized-300px,photos/SA-HA-LP-front.png,masks/SA-HA-LP-front.tif
+AMP-plate-regrowth,S. aureus,SA-LA-HP,SA-LA-HP,front,LA-HP,Media (N3),normalized-300px,photos/SA-LA-HP-front.png,masks/SA-LA-HP-front.tif
