@@ -47,4 +47,4 @@ Open a notebook in `scripts/`. Set the input path and a results folder in the fi
 
 ## Data availability
 
-The microscopy example dataset is archived separately on Zenodo (reserved DOI: `10.5281/zenodo.25298694`). Once available, extract `microscopy.zip` into `amp_dataset/` so `fields.csv`, `images/`, and `masks/` are together inside `amp_dataset/microscopy/`. Keep the filenames and relative paths unchanged.
+The microscopy example dataset is archived separately on Zenodo (reserved DOI: `10.5281/zenodo.25298694`). Once available, extract `microscopy.zip` into `amp_dataset/` so `fields.csv`, `images/`, and `masks/` are together inside `amp_dataset/microscopy/`.
