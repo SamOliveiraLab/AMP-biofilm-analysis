@@ -1,4 +1,5 @@
 # AMP-biofilm-analysis
+![Dataset DOI reserved: 10.5281/zenodo.25298694](https://img.shields.io/badge/Dataset_DOI_reserved-10.5281%2Fzenodo.25298694-blue)
 Workflow for quantifying biofilm responses to antimicrobials under flow
 Which Treatments Keep Biofilms from Growing Back? A Platform for Comparing Antimicrobial Peptides
 Nona Hashemi, Thuanny Borba Rios, Jianna Evans, Mahboobeh Nasiri, Octávio Luiz Franco and Samuel M. D. Oliveira
