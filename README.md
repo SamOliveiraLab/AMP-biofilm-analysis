@@ -1,38 +1,52 @@
-# AMP-biofilm-analysis
-![Dataset DOI reserved: 10.5281/zenodo.25298694](https://img.shields.io/badge/Dataset_DOI_reserved-10.5281%2Fzenodo.25298694-blue) ![Python 3](https://img.shields.io/badge/Python-3-blue) [![Code license: MIT](https://img.shields.io/badge/Code_license-MIT-green)](LICENSE)
+# AMP Biofilm Analysis
 
-Workflow for quantifying biofilm responses to antimicrobials under flow
-Which Treatments Keep Biofilms from Growing Back? A Platform for Comparing Antimicrobial Peptides
-Nona Hashemi, Thuanny Borba Rios, Jianna Evans, Mahboobeh Nasiri, Octávio Luiz Franco and Samuel M. D. Oliveira
+![Python 3](https://img.shields.io/badge/Python-3-blue)
+![Dataset DOI reserved: 10.5281/zenodo.25298694](https://img.shields.io/badge/Dataset_DOI_reserved-10.5281%2Fzenodo.25298694-blue)
 
-Does removing more cells from a biofilm mean fewer bacteria will grow back? In this study, the treatments that detached the most cells differed from those that caused the most membrane damage. Measuring recovery overnight revealed differences that neither immediate measurement captured on its own.
+Workflow for quantifying biofilm responses to antimicrobials under flow.
 
-The study used a microfluidic platform to compare antimicrobial peptides, an antibiotic and their combinations against established Escherichia coli and Staphylococcus aureus biofilms under controlled flow. The combination experiments paired the antibiotic with EcDBS1R5 for E. coli and CrotAMP14 for S. aureus.
-What the study found
-- In S. aureus, the antibiotic alone reduced relative surface retention by 96.4%. After overnight recovery, 82.9% of cells had intact membranes, close to 83.5% in the untreated control. The corresponding fraction was 6.0% after the low-antibiotic, high-peptide combination.
-- In E. coli, three combinations produced liquid optical density readings near background, yet colonies were detectable on plates. Liquid measurements alone would have missed evidence of recovery.
-- In both species, the low-dose combination scored higher than the high-dose combination across the three imaging measurements.
-Guide to the figures
-Question	Main figures	Supplementary figures
-How does the platform connect microscopy with single-cell analysis?	1–2	S1–S5
-How many cells remained attached relative to the medium control?	3	S2
-What fraction of the remaining cells had intact membranes?	4	S3, S6–S7
-What did microscopy, liquid optical density (OD₆₀₀) and colony growth show after overnight recovery?	5	S8–S11
-How did treatment scores compare within and across species?	6–7	S12
+**Which Treatments Keep Biofilms from Growing Back? A Platform for Comparing Antimicrobial Peptides**  
+Nona Hashemi, Thuanny Borba Rios, Jianna Evans, Mahboobeh Nasiri, Octávio Luiz Franco, and Samuel M. D. Oliveira
 
-| Question | Main figures | Supplementary figures |
+The study used a microfluidic platform to compare antimicrobial peptides, an antibiotic, and their combinations against established *Escherichia coli* and *Staphylococcus aureus* biofilms. It measured how many cells remained attached, the membrane status of those cells, and what recovered overnight. These measurements capture different aspects of treatment response.
+
+## Workflow at a glance
+
+### Microscopy: cell counts and membrane classification
+
+![Phase-contrast image with cell outlines, background-subtracted fluorescence merge, and membrane classification map for the same field](assets/cell-classification.png)
+
+Phase-contrast segmentation defines the cells measured in the SYTO 9 and propidium iodide (PI) channels. The workflow reports membrane-intact, membrane-compromised, or undefined classifications and summarizes counts and fractions by field.
+
+### Liquid regrowth: OD₆₀₀
+
+<img src="assets/od600-normalized.png" alt="Normalized liquid regrowth comparison for Media and PBS" width="300">
+
+Raw well readings are blank-corrected and normalized to the matched growth-medium control. The example compares Media and PBS using the normalized readout. The notebook takes the plate-reader CSV.
+
+### Plate regrowth: colony-area segmentation
+
+![Agar plate photograph, segmented colony area, and isolated colonies highlighted for area calibration](assets/plate-segmentation.png)
+
+The workflow divides segmented colony area by a reference area per colony to estimate colony-forming units (CFU). Multiple views of the same plate are averaged before summarizing by condition.
+
+## Run the notebooks
+
+Install JupyterLab and the analysis dependencies in a Python environment:
+
+```bash
+python3 -m pip install jupyterlab numpy scipy pandas pillow
+python3 -m jupyterlab
+```
+
+Open a notebook in `scripts/`. Set the input path and a results folder in the final cell, then run the notebook. For plate regrowth, set `RUN_SYNTHETIC = False` for the real-data run.
+
+| Analysis | Input | CSV outputs |
 | --- | --- | --- |
-| How does the platform connect microscopy with single-cell analysis? | 1–2 | S1–S5 |
-| How many cells remained attached relative to the medium control? | 3 | S2 |
-| What fraction of the remaining cells had intact membranes? | 4 | S3, S6–S7 |
-| What did microscopy, liquid optical density (OD₆₀₀) and colony growth show after overnight recovery? | 5 | S8–S11 |
-| How did treatment scores compare within and across species? | 6–7 | S12 |
+| Microscopy | `amp_dataset/microscopy/fields.csv` and the TIFFs and masks it references | Per-cell classifications and per-field counts and fractions |
+| Liquid regrowth | `amp_dataset/od600/od600_well_inputs.csv` | Raw, corrected, and normalized well readings; condition summaries |
+| Plate regrowth | `amp_dataset/plates/manifest.csv`, `references.csv`, and the plate images and masks | Estimates by photo view, plate, and condition; reference areas |
 
-Supplementary Figure S13 and Tables 1–5 document replication, image metadata, cell classification, reference counts, exploratory comparisons and sample linkage.
-Interpreting the scores
-The composite score gives equal weight to reductions in attached-cell count, the membrane-intact fraction immediately after treatment and the membrane-intact fraction after overnight recovery. Each measurement is relative to the medium control for that species. Higher scores indicate larger overall reductions. Figure 6 plots 100 − score as surface height, so higher scores appear lower on the surface.
+## Data availability
 
-Liquid OD₆₀₀ and plate measurements provide additional evidence of recovery and do not enter the score. The membrane-intact fraction alone cannot establish how many cells grew back.
-Missing measurements. For three E. coli combinations (D–D, HA–LP and LA–HP), the overnight membrane-intact fraction could not be determined. The analysis assigned zero when calculating and plotting the scores. These scores are upper bounds. The corresponding S. aureus minus E. coli differences are lower bounds. A missing measurement does not establish absence of regrowth.
-
-The rankings are descriptive. Supplementary Figure S13 distinguishes biological samples from imaging fields, technical wells and plate views.
+The microscopy example dataset is archived separately on Zenodo (reserved DOI: `10.5281/zenodo.25298694`). Once available, extract `microscopy.zip` into `amp_dataset/` so `fields.csv`, `images/`, and `masks/` are together inside `amp_dataset/microscopy/`. Keep the filenames and relative paths unchanged.
