@@ -5,9 +5,6 @@
 
 Workflow for quantifying biofilm responses to antimicrobials under flow.
 
-**Which Treatments Keep Biofilms from Growing Back? A Platform for Comparing Antimicrobial Peptides**  
-Nona Hashemi, Thuanny Borba Rios, Jianna Evans, Mahboobeh Nasiri, Octávio Luiz Franco, and Samuel M. D. Oliveira
-
 The study used a microfluidic platform to compare antimicrobial peptides, an antibiotic, and their combinations against established *Escherichia coli* and *Staphylococcus aureus* biofilms. It measured how many cells remained attached, the membrane status of those cells, and what recovered overnight. These measurements capture different aspects of treatment response.
 
 ## Workflow at a glance
