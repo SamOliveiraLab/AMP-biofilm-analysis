@@ -1,0 +1,85 @@
+assay_id,plate_id,well_id,role,condition_id,blank_id,medium_id,raw_od600,source_workbook,source_sheet,source_cell,source_treatment,analysis_treatment,assignment_caveat
+EC,EC_single,E1,blank,EC_single,,,0.089,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,C87,,,Blank identity unverified.
+EC,EC_single,F1,blank,EC_single,,,0.092,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,C94,,,Blank identity unverified.
+EC,EC_single,G1,blank,EC_single,,,0.091,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,C101,,,Blank identity unverified.
+SA,SA_single,E10,blank,SA_single,,,0.09,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,L69,,,Blank identity unverified (N3).
+SA,SA_single,F10,blank,SA_single,,,0.09,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,L75,,,Blank identity unverified (N3).
+SA,SA_single,G10,blank,SA_single,,,0.089,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,L81,,,Blank identity unverified (N3).
+EC,EC_combination,G1,blank,EC_combination,,,0.048,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,C101,,,LB blank; matching volume unverified.
+EC,EC_combination,G2,blank,EC_combination,,,0.049,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,D101,,,LB blank; matching volume unverified.
+EC,EC_combination,G3,blank,EC_combination,,,0.048,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,E101,,,LB blank; matching volume unverified.
+SA,SA_combination,H1,blank,SA_combination,,,0.042,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,C80,,,Blank presumed to be N3.
+SA,SA_combination,H2,blank,SA_combination,,,0.042,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,D80,,,Blank presumed to be N3.
+SA,SA_combination,H3,blank,SA_combination,,,0.041,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,E80,,,Blank presumed to be N3.
+EC,EC_single,A1,medium,Media (LB),EC_single,,1.041,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,C59,PBS,LB,Medium assignment provisional; workbook and analysis labels differ.
+EC,EC_single,B1,medium,Media (LB),EC_single,,1.026,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,C66,PBS,LB,Medium assignment provisional; workbook and analysis labels differ.
+EC,EC_single,C1,medium,Media (LB),EC_single,,1.014,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,C73,PBS,LB,Medium assignment provisional; workbook and analysis labels differ.
+EC,EC_single,A2,sample,PBS,EC_single,Media (LB),0.919,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,D59,LB,PBS,Condition assignment provisional; workbook and analysis labels differ.
+EC,EC_single,B2,sample,PBS,EC_single,Media (LB),0.9,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,D66,LB,PBS,Condition assignment provisional; workbook and analysis labels differ.
+EC,EC_single,C2,sample,PBS,EC_single,Media (LB),0.911,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,D73,LB,PBS,Condition assignment provisional; workbook and analysis labels differ.
+EC,EC_single,A3,sample,Antibiotic,EC_single,Media (LB),0.996,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,E59,Antibiotic,Antibiotic,Assignment provisional.
+EC,EC_single,B3,sample,Antibiotic,EC_single,Media (LB),1.013,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,E66,Antibiotic,Antibiotic,Assignment provisional.
+EC,EC_single,C3,sample,Antibiotic,EC_single,Media (LB),0.985,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,E73,Antibiotic,Antibiotic,Assignment provisional.
+EC,EC_single,A4,sample,BotrAMP14,EC_single,Media (LB),1.01,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,F59,BotrAMP14,BotrAMP14,Assignment provisional.
+EC,EC_single,B4,sample,BotrAMP14,EC_single,Media (LB),1.001,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,F66,BotrAMP14,BotrAMP14,Assignment provisional.
+EC,EC_single,C4,sample,BotrAMP14,EC_single,Media (LB),1.001,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,F73,BotrAMP14,BotrAMP14,Assignment provisional.
+EC,EC_single,A5,sample,CrotAMP14,EC_single,Media (LB),0.921,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,G59,CrotAMP14,CrotAMP14,Assignment provisional.
+EC,EC_single,B5,sample,CrotAMP14,EC_single,Media (LB),0.945,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,G66,CrotAMP14,CrotAMP14,Assignment provisional.
+EC,EC_single,C5,sample,CrotAMP14,EC_single,Media (LB),0.97,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,G73,CrotAMP14,CrotAMP14,Assignment provisional.
+EC,EC_single,A6,sample,EcDBS1R5,EC_single,Media (LB),0.96,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,H59,EcDBS1R5,EcDBS1R5,Assignment provisional.
+EC,EC_single,B6,sample,EcDBS1R5,EC_single,Media (LB),0.972,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,H66,EcDBS1R5,EcDBS1R5,Assignment provisional.
+EC,EC_single,C6,sample,EcDBS1R5,EC_single,Media (LB),0.964,RFP-ECOLI-WITH-LEAD-READ(1).xlsx,Plate 1 - Sheet1,H73,EcDBS1R5,EcDBS1R5,Assignment provisional.
+SA,SA_single,A7,medium,Media (N3),SA_single,,0.67,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,I45,PBS,N3,Medium assignment provisional; workbook and analysis labels differ.
+SA,SA_single,B7,medium,Media (N3),SA_single,,0.683,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,I51,PBS,N3,Medium assignment provisional; workbook and analysis labels differ.
+SA,SA_single,C7,medium,Media (N3),SA_single,,0.689,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,I57,PBS,N3,Medium assignment provisional; workbook and analysis labels differ.
+SA,SA_single,A8,sample,PBS,SA_single,Media (N3),0.517,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,J45,N3,PBS,Condition assignment provisional; workbook and analysis labels differ.
+SA,SA_single,B8,sample,PBS,SA_single,Media (N3),0.576,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,J51,N3,PBS,Condition assignment provisional; workbook and analysis labels differ.
+SA,SA_single,C8,sample,PBS,SA_single,Media (N3),0.527,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,J57,N3,PBS,Condition assignment provisional; workbook and analysis labels differ.
+SA,SA_single,A9,sample,Antibiotic,SA_single,Media (N3),0.591,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,K45,Antibiotic,Antibiotic,Assignment provisional.
+SA,SA_single,B9,sample,Antibiotic,SA_single,Media (N3),0.668,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,K51,Antibiotic,Antibiotic,Assignment provisional.
+SA,SA_single,C9,sample,Antibiotic,SA_single,Media (N3),0.651,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,K57,Antibiotic,Antibiotic,Assignment provisional.
+SA,SA_single,A10,sample,BotrAMP14,SA_single,Media (N3),0.61,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,L45,BotrAMP14,BotrAMP14,Assignment provisional.
+SA,SA_single,B10,sample,BotrAMP14,SA_single,Media (N3),0.67,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,L51,BotrAMP14,BotrAMP14,Assignment provisional.
+SA,SA_single,C10,sample,BotrAMP14,SA_single,Media (N3),0.721,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,L57,BotrAMP14,BotrAMP14,Assignment provisional.
+SA,SA_single,A11,sample,CrotAMP14,SA_single,Media (N3),0.658,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,M45,CrotAMP14,CrotAMP14,Assignment provisional.
+SA,SA_single,B11,sample,CrotAMP14,SA_single,Media (N3),0.716,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,M51,CrotAMP14,CrotAMP14,Assignment provisional.
+SA,SA_single,C11,sample,CrotAMP14,SA_single,Media (N3),0.699,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,M57,CrotAMP14,CrotAMP14,Assignment provisional.
+SA,SA_single,A12,sample,EcDBS1R5,SA_single,Media (N3),0.618,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,N45,EcDBS1R5,EcDBS1R5,Assignment provisional.
+SA,SA_single,B12,sample,EcDBS1R5,SA_single,Media (N3),0.629,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,N51,EcDBS1R5,EcDBS1R5,Assignment provisional.
+SA,SA_single,C12,sample,EcDBS1R5,SA_single,Media (N3),0.643,s.auresus-correct-data-sep12(1).xlsx,Plate 2 - Sheet1,N57,EcDBS1R5,EcDBS1R5,Assignment provisional.
+EC,EC_combination,D2,sample,L-L,EC_combination,Media (LB),0.725,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,D80,L–L,L–L,
+EC,EC_combination,E2,sample,L-L,EC_combination,Media (LB),0.667,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,D87,L–L,L–L,
+EC,EC_combination,F2,sample,L-L,EC_combination,Media (LB),0.671,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,D94,L–L,L–L,
+EC,EC_combination,D3,sample,D-D,EC_combination,Media (LB),0.061,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,E80,Default,Default,
+EC,EC_combination,E3,sample,D-D,EC_combination,Media (LB),0.059,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,E87,Default,Default,
+EC,EC_combination,F3,sample,D-D,EC_combination,Media (LB),0.059,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,E94,Default,Default,
+EC,EC_combination,D4,sample,LA-HP,EC_combination,Media (LB),0.051,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,F80,LA–HP,LA–HP,
+EC,EC_combination,E4,sample,LA-HP,EC_combination,Media (LB),0.046,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,F87,LA–HP,LA–HP,
+EC,EC_combination,F4,sample,LA-HP,EC_combination,Media (LB),0.053,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,F94,LA–HP,LA–HP,
+EC,EC_combination,D5,sample,HA-LP,EC_combination,Media (LB),0.046,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,G80,HA–LP,HA–LP,
+EC,EC_combination,E5,sample,HA-LP,EC_combination,Media (LB),0.045,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,G87,HA–LP,HA–LP,
+EC,EC_combination,F5,sample,HA-LP,EC_combination,Media (LB),0.046,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,G94,HA–LP,HA–LP,
+EC,EC_combination,D6,sample,H-H,EC_combination,Media (LB),0.213,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,H80,H–H,H–H,
+EC,EC_combination,E6,sample,H-H,EC_combination,Media (LB),0.196,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,H87,H–H,H–H,
+EC,EC_combination,F6,sample,H-H,EC_combination,Media (LB),0.194,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,H94,H–H,H–H,
+EC,EC_combination,D8,sample,Tween 20,EC_combination,Media (LB),0.052,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,J80,Tween 20,Tween 20,
+EC,EC_combination,E8,sample,Tween 20,EC_combination,Media (LB),0.056,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,J87,Tween 20,Tween 20,
+EC,EC_combination,F8,sample,Tween 20,EC_combination,Media (LB),0.054,rfp-ecoli-oct22-combinatory.xlsx,Plate 1 - Sheet1,J94,Tween 20,Tween 20,
+SA,SA_combination,A1,sample,H-H,SA_combination,Media (N3),0.393,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,C45,H–H,H–H,
+SA,SA_combination,B1,sample,H-H,SA_combination,Media (N3),0.432,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,C50,H–H,H–H,
+SA,SA_combination,C1,sample,H-H,SA_combination,Media (N3),0.422,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,C55,H–H,H–H,
+SA,SA_combination,A2,sample,L-L,SA_combination,Media (N3),0.426,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,D45,L–L,L–L,
+SA,SA_combination,B2,sample,L-L,SA_combination,Media (N3),0.441,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,D50,L–L,L–L,
+SA,SA_combination,C2,sample,L-L,SA_combination,Media (N3),0.439,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,D55,L–L,L–L,
+SA,SA_combination,A3,sample,HA-LP,SA_combination,Media (N3),0.28,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,E45,HA–LP,HA–LP,
+SA,SA_combination,B3,sample,HA-LP,SA_combination,Media (N3),0.284,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,E50,HA–LP,HA–LP,
+SA,SA_combination,C3,sample,HA-LP,SA_combination,Media (N3),0.285,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,E55,HA–LP,HA–LP,
+SA,SA_combination,A4,sample,LA-HP,SA_combination,Media (N3),0.397,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,F45,LA–HP,LA–HP,
+SA,SA_combination,B4,sample,LA-HP,SA_combination,Media (N3),0.399,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,F50,LA–HP,LA–HP,
+SA,SA_combination,C4,sample,LA-HP,SA_combination,Media (N3),0.389,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,F55,LA–HP,LA–HP,
+SA,SA_combination,A5,sample,D-D,SA_combination,Media (N3),0.144,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,G45,Default,Default,
+SA,SA_combination,B5,sample,D-D,SA_combination,Media (N3),0.141,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,G50,Default,Default,
+SA,SA_combination,C5,sample,D-D,SA_combination,Media (N3),0.141,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,G55,Default,Default,
+SA,SA_combination,A6,sample,Tween 20,SA_combination,Media (N3),0.272,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,H45,Tween 20,Tween 20,
+SA,SA_combination,B6,sample,Tween 20,SA_combination,Media (N3),0.259,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,H50,Tween 20,Tween 20,
+SA,SA_combination,C6,sample,Tween 20,SA_combination,Media (N3),0.261,s-aureus-combinatoryresults.xlsx,Plate 1 - Sheet1,H55,Tween 20,Tween 20,
