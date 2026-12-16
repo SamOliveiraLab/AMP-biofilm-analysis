@@ -18,6 +18,13 @@ What fraction of the remaining cells had intact membranes?	4	S3, S6–S7
 What did microscopy, liquid optical density (OD₆₀₀) and colony growth show after overnight recovery?	5	S8–S11
 How did treatment scores compare within and across species?	6–7	S12
 
+| Question | Main figures | Supplementary figures |
+| --- | --- | --- |
+| How does the platform connect microscopy with single-cell analysis? | 1–2 | S1–S5 |
+| How many cells remained attached relative to the medium control? | 3 | S2 |
+| What fraction of the remaining cells had intact membranes? | 4 | S3, S6–S7 |
+| What did microscopy, liquid optical density (OD₆₀₀) and colony growth show after overnight recovery? | 5 | S8–S11 |
+| How did treatment scores compare within and across species? | 6–7 | S12 |
 
 Supplementary Figure S13 and Tables 1–5 document replication, image metadata, cell classification, reference counts, exploratory comparisons and sample linkage.
 Interpreting the scores
